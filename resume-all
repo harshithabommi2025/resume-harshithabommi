@@ -1,0 +1,149 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{enumitem}
+\setlist[itemize]{itemsep=1.1pt}
+\usepackage{latexsym}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+\geometry{left=0.5in, right=0.5in, top=0.5in, bottom=0.5in}
+
+\input{glyphtounicode}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \small #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    \textbf{\Huge \scshape Harshitha Bommi} \\ \vspace{3pt}
+    \small (940) 326-1295 $|$
+    \href{mailto:harshithabommi2024@gmail.com}{\underline{harshithabommi2024@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/bommi-harshitha-4686ba250}{\underline{linkedin.com/in/bommi-harshitha-4686ba250}}
+    \vspace{-0.7\baselineskip}
+\end{center}
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubheading
+{University of Central Oklahoma}{Aug 2024 -- Present}
+{M.S. in Computer Science}{Edmond, OK}
+\resumeItemListStart
+\resumeItem{Graduate coursework: Database Systems, Software Engineering, Mobile Application Development, Machine Learning, Cloud Computing.}
+\resumeItemListEnd
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+
+\resumeSubheading
+{University of Central Oklahoma}{Jan 2025 -- Present}
+{Research Volunteer -- Machine Learning}{Edmond, OK}
+\resumeItemListStart
+\resumeItem{Collaborating under Professor Gowtham Mylavarapu on ML-focused research, including CNN preprocessing and sign-language translation.}
+\resumeItem{Assisting in dataset preparation, model evaluation, and GUI integration for accessibility-based ML tools.}
+\resumeItemListEnd
+
+\resumeSubheading
+{CloudOne AI Robotics}{Jan 2024 -- Jun 2024}
+{Junior Software Engineer (Intern)}{Remote}
+\resumeItemListStart
+\resumeItem{Developed an open-source voice-activated medical chatbot leveraging Mistral 7B, RAG, and LlamaIndex for domain-specific responses.}
+\resumeItem{Integrated Coqui-AI TTS v2 and Mozilla DeepSpeech STT to support hands-free interaction.}
+\resumeItem{Enhanced retrieval accuracy by optimizing prompt templates for medical knowledge queries.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Shiftwave Technologies}{May 2023 -- Jun 2023}
+{Software/Web Developer (Intern)}{Visakhapatnam, India}
+\resumeItemListStart
+\resumeItem{Built responsive front-end interfaces using HTML, CSS, and jQuery for client dashboards.}
+\resumeItem{Implemented AJAX-based data fetching and PHP backend logic for user management and booking operations.}
+\resumeItem{Managed MySQL database for menu, admin, and user data, improving load times by 20\%.}
+\resumeItemListEnd
+
+%----------- PROJECTS -----------
+\section{Projects}
+
+\resumeProjectHeading
+{\textbf{Hand Gesture Recognition and Voice Conversion} $|$ Python, CNN, OpenCV, Tkinter}{2023}
+\resumeItemListStart
+\resumeItem{Developed a CNN-based system translating sign language into text and speech, aiding communication for speech-impaired users.}
+\resumeItem{Applied Gaussian blur, adaptive thresholding, and 128x128 image preprocessing to train the CNN with 95\% accuracy.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Data Analysis Dashboard using Power BI} $|$ Power BI, SQL, Excel}{2023}
+\resumeItemListStart
+\resumeItem{Designed an academic performance dashboard displaying CGPA, SGPA, backlog data, and placement trends.}
+\resumeItem{Automated data refresh using SQL integration, supporting five-year visualization of institutional metrics.}
+\resumeItemListEnd
+
+%----------- SKILLS -----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in]
+    \small{
+        \item{\textbf{Languages}: Java, Python, C/C++, Dart, SQL, HTML, CSS, JavaScript, PHP}
+        \item{\textbf{Frameworks \& Tools}: Flutter, Firebase (Firestore, Auth, FlutterFire CLI), MySQL, Power BI, jQuery, Git, VS Code, Visual Studio, IDLE}
+        \item{\textbf{Core Areas}: Software Engineering, Machine Learning, Generative AI, Mobile App Development, Data Visualization}
+    }
+\end{itemize}
+
+%----------- CERTIFICATIONS -----------
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in]
+    \small{
+        \item{IT Essentials -- Cisco (2022)}
+        \item{Programming Essentials in C++ -- Cisco (2022)}
+        \item{Cybersecurity Essentials -- Cisco (2023)}
+        \item{AWS Workshop -- JNTU Kakinada (2023)}
+        \item{RPA -- Robotic Process Automation (Virtual Internship)}
+    }
+\end{itemize}
+
+\end{document}
